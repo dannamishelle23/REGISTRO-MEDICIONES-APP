@@ -1,13 +1,13 @@
-# Examen_Moviles
+# Aplicacion para hacer registros de los medidores de agua 
 
-Esta aplicación móvil fue creada para digitalizar la toma de lecturas de medidores de agua en el Distrito Metropolitano de Quito. La idea es que los encargados de registrar las lecturas puedan hacerlo directamente desde su teléfono, de forma rápida, confiable y con evidencia visual, sin depender de formularios en papel. Para esto usamos Ionic + Angular en el frontend y Supabase en el backend.
+Esta aplicación móvil fue creada para digitalizar la toma de lecturas de medidores de agua en la ciudad de Quito, con el fin de que los usuarios encargados de los medidores tengan una aplicacion que les permita registrar las mediciones desde su teléfono, de forma rápida y confiable, sin depender de formularios en papel. 
+La base de datos que se utilizó fue Supabase.
 
-# Qué hace la app
-## Captura de evidencia
+# Funcionalidad de la app
 
 Permite tomar fotos del medidor y de la fachada de la vivienda.
 
-Todas las imágenes se guardan en Supabase Storage para que queden registradas de manera segura.
+Todas las imágenes se guardan en Supabase Storage de manera segura.
 
 <img width="929" height="397" alt="image" src="https://github.com/user-attachments/assets/34e381fc-9f09-4bc3-a53e-f9ff2cecbecf" />
 
@@ -34,8 +34,8 @@ Identificación del usuario que realizó la medición.
 <img width="919" height="318" alt="image" src="https://github.com/user-attachments/assets/1a3a0800-302d-46d0-89ef-282a218f003d" />
 
 
-# Perfiles de usuario
-## Medidor
+# Perfiles (roles) de usuario
+## 1. Medidor
 
 Puede registrar nuevas lecturas con fotos y ubicación.
 
@@ -44,7 +44,7 @@ Solo ve sus propios registros gracias a las políticas RLS de Supabase.
 <img width="926" height="917" alt="image" src="https://github.com/user-attachments/assets/df8ba8eb-2c20-42a3-8b52-0356a94093c3" />
 
 
-## Administrador
+## 2. Administrador
 
 Puede ver todos los registros de todos los medidores.
 
