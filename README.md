@@ -31,8 +31,6 @@ Observaciones adicionales si el usuario quiere anotarlas.
 
 Identificación del usuario que realizó la medición.
 
-<img width="919" height="318" alt="image" src="https://github.com/user-attachments/assets/1a3a0800-302d-46d0-89ef-282a218f003d" />
-
 
 # Perfiles (roles) de usuario
 ## 1. Medidor
@@ -41,14 +39,10 @@ Puede registrar nuevas lecturas con fotos y ubicación.
 
 Solo ve sus propios registros gracias a las políticas RLS de Supabase.
 
-<img width="926" height="917" alt="image" src="https://github.com/user-attachments/assets/df8ba8eb-2c20-42a3-8b52-0356a94093c3" />
-
 
 ## 2. Administrador
 
 Puede ver todos los registros de todos los medidores.
 
 Accede a fotos, coordenadas y enlaces de Google Maps.
-
-<img width="952" height="545" alt="image" src="https://github.com/user-attachments/assets/86847e3b-4698-4d97-bfe2-b0d3591c1edc" />
 
